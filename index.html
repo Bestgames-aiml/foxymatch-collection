@@ -1,86 +1,131 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Foxy Match - Collection</title>
     <style>
-      table {
-        width: 70%;
-        border-collapse: collapse;
-        margin: 20px 0;
+      /* Use a clean web-safe font */
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        margin: 20px;
+        color: #222;
+        line-height: 1.6;
       }
-      th, td {
-        border: 1px solid #333;
-        padding: 8px;
+
+      h1 {
         text-align: center;
       }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+        font-size: 0.95rem;
+      }
+
+      th, td {
+        border: 1px solid #333;
+        padding: 10px;
+        text-align: center;
+        word-wrap: break-word;
+      }
+
       th {
         background-color: #f2f2f2;
+      }
+
+      /* Make tables scrollable on small screens */
+      .table-container {
+        overflow-x: auto;
+        margin-bottom: 20px;
+      }
+
+      /* Adjust font sizes for mobile */
+      @media (max-width: 600px) {
+        body {
+          font-size: 0.9rem;
+        }
+        h1 {
+          font-size: 1.4rem;
+        }
+        th, td {
+          padding: 8px;
+          font-size: 0.85rem;
+        }
       }
     </style>
   </head>
   <body>
     <h1>Foxy Match - Collection</h1>
 
-    <table>
-      <tr>
-        <th>Card Pack</th>
-        <th>Description</th>
-      </tr>
-      <tr>
-        <td>Bronze Pack (Common)</td>
-        <td>This pack contains two cards.</td>
-      </tr>
-      <tr>
-        <td>Green Pack (Uncommon)</td>
-        <td>This pack contains three cards.</td>
-      </tr>
-      <tr>
-        <td>Blue Pack (Rare) </td>
-        <td>This pack contains four cards.</td>
-      </tr>
-      <tr>
-        <td>Purple Pack (Epic)</td>
-        <td>Contains six cards. At least one card with three stars or more. 
-        <p>1. If three packs in the row did not contain a new card the probability to draw a new card increases by 30%.</p>
-        <p>2. If four pack in the row did not contain a new card the probability to draw a new card increases by 60%. </p>
-        <p>3. If five packs in the row did not contain a new card, the player is guaranteed to draw a new card.</p>
-        </td>
-      </tr>
-      <tr>
-        <td>Red Pack (Legendary)</td>
-        <td>Contains six cards. At least one new card is guaranteed.</td>
-      </tr>
-    </table>
+    <div class="table-container">
+      <table>
+        <tr>
+          <th>Card Pack</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>Bronze Pack (Common)</td>
+          <td>This pack contains two cards.</td>
+        </tr>
+        <tr>
+          <td>Green Pack (Uncommon)</td>
+          <td>This pack contains three cards.</td>
+        </tr>
+        <tr>
+          <td>Blue Pack (Rare)</td>
+          <td>This pack contains four cards.</td>
+        </tr>
+        <tr>
+          <td>Purple Pack (Epic)</td>
+          <td>
+            Contains six cards. At least one card with three stars or more.
+            <p>1. If two packs in a row did not contain a new card, the probability to draw a new card increases by 30%.</p>
+            <p>2. If three packs in a row did not contain a new card, the probability to draw a new card increases by 60%.</p>
+            <p>3. If four packs in a row did not contain a new card, the player is guaranteed to draw a new card.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>Red Pack (Legendary)</td>
+          <td>Contains six cards. At least one new card is guaranteed.</td>
+        </tr>
+      </table>
+    </div>
 
-
-    <table>
-      <tr>
-        <th>Card Type</th>
-        <th>Probability</th>
-        <th>Purple Pack (Epic) First card base probability</th>
-      </tr>
-      <tr>
-        <td>1-Star Card</td>
-        <td>50%</td>
-        <td>-</td>
-      </tr>
-      <tr>
-        <td>2-Star Card</td>
-        <td>25%</td>
-        <td>-</td>
-      </tr>
-        <td>3-Star Card</td>
-        <td>15%</td>
-        <td>90%</td>
-      </tr>
-        <td>4-Star Card</td>
-        <td>7%</td>
-        <td>7%</td>
-      </tr>
-        <td>5-Star Card</td>
-        <td>3%</td>
-        <td>3%</td>
-      </tr>
-    </table>
+    <div class="table-container">
+      <table>
+        <tr>
+          <th>Card Type</th>
+          <th>Probability</th>
+          <th>Purple Pack (Epic) First card base probability</th>
+        </tr>
+        <tr>
+          <td>1-Star Card</td>
+          <td>50%</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>2-Star Card</td>
+          <td>25%</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>3-Star Card</td>
+          <td>15%</td>
+          <td>90%</td>
+        </tr>
+        <tr>
+          <td>4-Star Card</td>
+          <td>7%</td>
+          <td>7%</td>
+        </tr>
+        <tr>
+          <td>5-Star Card</td>
+          <td>3%</td>
+          <td>3%</td>
+        </tr>
+      </table>
+    </div>
   </body>
 </html>
